@@ -2926,7 +2926,7 @@ $('endMenu').addEventListener('click',()=>{$('end').hidden=true;if(!(NET&&!NET.h
 // ---------- editor de posição dos botões (celular) ----------
 const ED=['fire','fireL','aim','rel','jump','crouch','act','pause','fs','clk','gbar','kbar','bar','ammo','mm','top'];
 let editing=false,edSel=null,edDrag=null,barDrag=null;
-const LAY0={top:{x:.186,y:.077,s:1.1},clk:{x:.5,y:.085,s:1},mm:{x:.891,y:.173,s:1.35},fs:{x:.69,y:.095,s:1.05},pause:{x:.757,y:.095,s:1.05},gbar:{x:.087,y:.38,s:.9},ammo:{x:.611,y:.09,s:.8},rel:{x:.967,y:.596,s:.9},aim:{x:.915,y:.44,s:1.2},jump:{x:.821,y:.874,s:1},crouch:{x:.744,y:.877,s:1},act:{x:.665,y:.62,s:.9},fire:{x:.93,y:.829,s:1.1},fireL:{x:.142,y:.776,s:1},kbar:{x:.505,y:.82,s:.8},bar:{x:.502,y:.92,s:.9}};
+const LAY0={top:{x:.186,y:.077,s:1.1},clk:{x:.5,y:.085,s:1},mm:{x:.891,y:.173,s:1.35},fs:{x:.69,y:.095,s:1.05},pause:{x:.757,y:.095,s:1.05},gbar:{x:.087,y:.38,s:.9},ammo:{x:.611,y:.09,s:.8},rel:{x:.9425,y:.6,s:.9},aim:{x:.878,y:.488,s:1.2},jump:{x:.7925,y:.886,s:1},crouch:{x:.7106,y:.8875,s:1},act:{x:.665,y:.62,s:.9},fire:{x:.8997,y:.823,s:1.1},fireL:{x:.142,y:.776,s:1},kbar:{x:.505,y:.82,s:.8},bar:{x:.502,y:.92,s:.9}};
 const NEWB=['crouch','act','clk']; // botões novos: quem já editou os outros recebe estes no lugar padrão
 const curLayout=()=>cfg.layout&&Object.keys(cfg.layout).length?cfg.layout:isTouch?LAY0:{};
 const TOPW=98,TOPH=16.5;
@@ -3038,7 +3038,7 @@ const boot=d=>{
  if(cfg.fr!=='contra')cfg.fr='mesmo';
  if(isTouch&&!(cfg.lv>=2)){if(Object.keys(cfg.layout).length)for(const k of ['mm','fs','pause','ammo'])cfg.layout[k]={...LAY0[k]};delete cfg.layout.wbar;cfg.lv=2}
  // quem não tinha mexido nestes recebe o lugar novo
- if(isTouch&&cfg.lv!==3){const od={fs:[.665,.095],pause:[.738,.095],gbar:[.087,.422],ammo:[.735,.255]},L=cfg.layout||{};for(const k in od)if(L[k]&&Math.abs(L[k].x-od[k][0])<.004&&Math.abs(L[k].y-od[k][1])<.004)L[k]={...LAY0[k]};cfg.lv=3}
+ if(isTouch&&cfg.lv!==4){const od={rel:[.967,.596],aim:[.915,.44],jump:[.821,.874],crouch:[.744,.877],fire:[.93,.829],fs:[.665,.095],pause:[.738,.095],gbar:[.087,.422],ammo:[.735,.255]},L=cfg.layout||{};for(const k in od)if(L[k]&&Math.abs(L[k].x-od[k][0])<.004&&Math.abs(L[k].y-od[k][1])<.004)L[k]={...LAY0[k]};cfg.lv=4}
  if(cfg.mg!==3){cfg.mg=3;cfg.zoa=0;if(+cfg.op===30)cfg.op=40}cfg.op=Number.isFinite(+cfg.op)?clamp(+cfg.op,0,75):40;loadMap(cfg.map);syncUI();applyLayout();applySight();applyStyle();applyQuality();startMatch();started=false;openMenu();netInit();
  requestAnimationFrame(frame);
 };
