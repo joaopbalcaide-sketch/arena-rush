@@ -335,7 +335,7 @@ body.guest #t-partida .chips button{cursor:default;opacity:.62}body.guest #t-par
   </nav>
   <div class="tab" id="t-partida">
    <p id="lock">🔒 O anfitrião escolhe a partida</p>
-   <h3>Modo</h3><div class="chips" data-for="mode"></div>
+   <h3>Modo</h3><div class="chips" data-for="mode"></div><a id="goTerror" href="terror.html" hidden style="display:block;margin:8px 0;padding:11px 14px;border-radius:10px;background:#8f1d16;color:#fff;font-weight:700;text-decoration:none;text-align:center">Terror: labirinto com até 4 amigos</a>
    <div id="tfBox"><h3>Seu time</h3><div class="chips" data-for="tf0"></div><h3>Adversário</h3><div class="chips" data-for="tf1"></div></div>
    <h3>Mapa</h3><div class="chips" data-for="map"></div>
    <h3>Horário</h3><div class="chips" data-for="tod"></div>
@@ -2062,7 +2062,7 @@ function msHtml(){const m=MODES[cfg.mode];
 // Imita a sala do Claude (peers, onPeers, presence, join, leave), então o resto do jogo não muda.
 // Cada um tem um id próprio; a "porta" é um id público com o código da sala, que apresenta quem chega
 // aos que já estão dentro. Se quem segura a porta sai, outro da sala assume.
-const WEB=!window.claude,WEBMAX=8;
+const WEB=!window.claude,WEBMAX=8;if(WEB)$('goTerror').hidden=false;else $('goTerror').style.display='none';
 function webRoom(){
  const RND=n=>{const a=new Uint32Array(n);crypto.getRandomValues(a);return Array.from(a,x=>'abcdefghijkmnpqrstuvwxyz23456789'[x%32]).join('')};
  const me='arp'+RND(14),door=c=>'arena-rush-sala-'+c,wait=ms=>new Promise(r=>setTimeout(r,ms));
