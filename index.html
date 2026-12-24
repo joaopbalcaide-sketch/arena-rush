@@ -462,6 +462,8 @@ const NADE={frag:{name:'Frag',key:'G',col:0x3f5a2a,fuse:2,r:7},flash:{name:'Luz'
 
 // ---------- renderização ----------
 let NIGHT=false;
+// os desenhos das paredes ficam na memória comum: alguns celulares Android apagam os que ficam na placa de vídeo e as casas saem pretas
+{const G=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,o){return t==='2d'&&!o&&!this.isConnected?G.call(this,t,{willReadFrequently:true}):G.apply(this,arguments)}}
 const canvas=$('c');
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});
 renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;
@@ -508,7 +510,17 @@ const beam=new THREE.Group();for(const [d,c] of [[34,0x625e52],[20,0x746f62],[11
 beam.visible=false;camera.add(beam);
 
 // ---------- texturas procedurais ----------
-function mk(size,draw){const c=document.createElement('canvas');c.width=c.height=size*2;const g=c.getContext('2d');g.scale(2,2);draw(g,size);const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());return t}
+// confere se algum desenho sumiu, refaz o que falta e manda tudo de novo para a placa de vídeo
+const TEXS=[];let texBad=false;
+const blank=c=>{const g=c.getContext('2d'),n=c.width;if(!g||g.isContextLost&&g.isContextLost())return true;for(const [x,y] of [[.31,.27],[.62,.71],[.5,.13]])if(g.getImageData(n*x|0,n*y|0,1,1).data[3])return false;return true};
+function healTex(){texBad=false;let lost=0;
+ for(const q of TEXS){if(blank(q.t.image)){q.t.image=q.make();lost++}q.t.needsUpdate=true}
+ for(const k in nrmTx){if(lost||blank(nrmTx[k].image)){const o=nrmTx[k];delete nrmTx[k];o.image=nrmTex(k).image;nrmTx[k]=o}nrmTx[k].needsUpdate=true}
+ scene.traverse(o=>{for(const m of [].concat(o.material||[]))for(const t of [m.map,m.emissiveMap])if(t&&t.isTexture&&t.image)t.needsUpdate=true});return lost}
+canvas.addEventListener('webglcontextrestored',()=>{texBad=true});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&isTouch)texBad=true});
+function mk(size,draw){const make=()=>{const c=document.createElement('canvas');c.width=c.height=size*2;const g=c.getContext('2d');g.scale(2,2);draw(g,size);return c},t=mk0(make());if(draw.length>1)TEXS.push({t,make});return t}
+function mk0(c){const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());return t}
 function grain(g,s,a){s=g.canvas.width;const d=g.getImageData(0,0,s,s),p=d.data;for(let i=0;i<p.length;i+=4){const n=(rnd()-0.5)*a;p[i]+=n;p[i+1]+=n;p[i+2]+=n}g.putImageData(d,0,0)}
 function blot(g,s,n,col,r0,r1){g.fillStyle=col;for(let i=0;i<n;i++){const x=rnd()*s,y=rnd()*s,r=r0+rnd()*(r1-r0);for(const [ox,oy] of [[0,0],[s,0],[-s,0],[0,s],[0,-s]]){g.beginPath();g.arc(x+ox,y+oy,r,0,7);g.fill()}}}
 function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.fill()}
@@ -3215,6 +3227,7 @@ function frame(now){
  if(flashT>0){flashT-=dt;if(flashT<=0)flash.visible=false}
  mLight.intensity=flashT>0?1.8:0;
  // sombras: refeitas em quadros alternados (ninguém nota, e o quadro fica mais leve)
+ if(texBad)try{healTex()}catch(e){}
  if(++frN%2===0||!running)renderer.shadowMap.needsUpdate=true;
  renderer.render(scene,camera);
  updateDn(dt);drawHud();
