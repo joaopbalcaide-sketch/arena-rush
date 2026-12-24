@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Arena Rush</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Arena Rush">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1d1410">
 <meta name="claude:search" content="Jogo de tiro em primeira pessoa no navegador, para computador ou celular, contra bots. Seis modos de partida: mata-mata em equipe, todos contra todos, dominação com bandeiras A, B e C, troca de arma, duelo X1 e bomba, com placar, tempo e replay do último abate. Dois estilos visuais: arcade com bonecos de bloco ou realista com soldados de forma humana, armas detalhadas, mira holográfica e luneta com retículo. Seis mapas (metrô de três andares, morro com lajes e becos, Complexo, Galpão coberto, Escola e Castelo), dez armas, três granadas, killstreaks, minimapa giratório, feed de abates e editor de posição dos botões de toque. Dá para jogar com amigos numa sala ao vivo: um cria a sala e os outros entram, cada um no seu aparelho.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
@@ -105,6 +112,11 @@ body:not(.touch) #fire,body:not(.touch) #jump,body:not(.touch) #rel,body:not(.to
 #dead[hidden]{display:none}
 #dead .nx,#dead.nr .rn{display:none}#dead.nr .nx{display:inline}
 #dead span{color:var(--sand)}
+#ios{position:fixed;inset:0;z-index:90;background:rgba(12,8,6,.88);display:flex;overflow:auto;padding:calc(10px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left));-webkit-overflow-scrolling:touch}
+#ios[hidden]{display:none}#ios .bx{margin:auto;max-width:560px;background:#2a1c15;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 18px}
+#ios h2{margin:0 0 4px;font-size:20px;color:var(--sand)}#ios p{margin:0 0 6px;font-size:14px}#ios ol{margin:0 0 10px;padding-left:22px;font-size:15px}#ios li{margin:4px 0}#ios svg{width:18px;height:18px;vertical-align:-3px}
+#ios button{width:100%;height:42px;border:0;border-radius:10px;background:var(--red);color:#fff;font:700 17px 'Chakra Petch',sans-serif;cursor:pointer}
+body.app #fs,body.app #fsM{display:none!important}
 #rot{left:50%;top:calc(60px + env(safe-area-inset-top));transform:translateX(-50%);background:var(--sand);color:var(--ink);padding:6px 14px;border-radius:20px;font-weight:700;font-size:14px;display:none;white-space:nowrap}
 @media (orientation:portrait){body.touch #rot{display:block}}
 #menu[hidden]{display:none}
@@ -297,6 +309,9 @@ body.guest #t-partida .chips button{cursor:default;opacity:.62}body.guest #t-par
 <div id="end" hidden><div class="acts"><button id="again">Jogar de novo</button><button id="endMenu">Menu</button></div><div class="box"><h2 id="endT">Vitória</h2><p id="endS"></p><div id="endHi" hidden></div><div id="endTab"></div></div></div>
 <div class="hud" id="dead" hidden><div>Eliminado por <span id="killer">bot</span><br><small class="rn">renascendo em <span id="deadT">3</span>…</small><small class="nx">você volta na próxima rodada</small></div></div>
 
+<div id="ios" hidden><div class="bx"><h2>Tela cheia no iPhone</h2><p>O iPhone não deixa um site ocupar a tela toda. O jeito é pôr o jogo na tela inicial, uma vez só:</p>
+ <ol><li>No Safari, toque em <b>Compartilhar</b> <svg viewBox="0 0 24 24" fill="none" stroke="#7db7ff" stroke-width="2" aria-hidden="true"><path d="M12 15V3M8 6.5 12 3l4 3.5M7 10H5v11h14V10h-2"/></svg>. Se não aparecer, toque antes nos três pontinhos.</li><li>Role a lista e escolha <b>Adicionar à Tela de Início</b>. Se aparecer "Abrir como App", deixe ligado.</li><li>Abra o jogo pelo <b>ícone novo</b> e deite o celular.</li></ol>
+ <p id="iosR" hidden></p><button type="button" id="iosX">Entendi</button></div></div>
 <div id="menu">
  <aside class="mside">
   <h1>Arena <span>Rush</span></h1>
@@ -3094,7 +3109,13 @@ $('go').addEventListener('click',()=>{
  }else lockPointer();
 });
 const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
-function fsTip(){$('fsTip').hidden=false}
+const IPH=/iPhone|iPod/.test(navigator.userAgent),asApp=()=>navigator.standalone===true||matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches&&!fsEl();
+// aberto pelo ícone: já está em tela cheia, o botão some
+if(isTouch&&asApp())document.body.classList.add('app');
+// o iPhone informa o tamanho antigo logo depois de girar
+if(isTouch)addEventListener('orientationchange',()=>{for(const t of [120,400,900])setTimeout(()=>dispatchEvent(new Event('resize')),t)});
+$('iosX').addEventListener('click',()=>{$('ios').hidden=true});
+function fsTip(){if(WEB&&IPH){const r=$('iosR');r.hidden=!NET;if(NET)r.innerHTML=`Você está na sala <b>${esc(NET.code)}</b>. Pelo ícone, entre de novo em Amigos com esse código.`;$('ios').hidden=false}else $('fsTip').hidden=false}
 function goFS(toggle,quiet){const d=document.documentElement;
  try{if(fsEl()){if(toggle)(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
   const f=d.requestFullscreen||d.webkitRequestFullscreen;if(!f){if(!quiet)fsTip();return}
