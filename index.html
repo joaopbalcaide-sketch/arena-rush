@@ -3262,6 +3262,13 @@ const boot=d=>{
 window.claude?.hot?.snapshot(()=>({kills:P.kills,deaths:P.deaths,cfg}));
 if(!Array.isArray(cfg.ks)||cfg.ks.some(k=>!KS[k]))cfg.ks=['uav','turret','air'];if(!Array.isArray(cfg.arms)||!cfg.arms.length||cfg.arms.length>4||cfg.arms.some(i=>!WEAP[i]))cfg.arms=[0,1,2,3];
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+// ---------- versão nova: o jogo se atualiza sozinho, sem refazer o atalho ----------
+const UPD=(free,seen,before)=>{if(window.claude||!/^(https:)$/.test(location.protocol)&&!/^(localhost|127\.0\.0\.1)$/.test(location.hostname))return;const born=Date.parse(document.lastModified),KEY='arena-upd';let nv=0,busy=false,btn=null;
+ const go=async()=>{if(busy)return;busy=true;if(btn)btn.textContent='Atualizando…';try{sessionStorage.setItem(KEY,nv+'|'+Date.now())}catch(e){}try{await Promise.all([location.pathname+location.search,'./','terror.html'].map(u=>fetch(u,{cache:'reload'}).then(r=>r.text())))}catch(e){busy=false;if(btn)btn.textContent='Sem internet. Toque de novo';return}location.reload()};
+ const act=()=>{if(!nv||busy)return;let t=[0,0];try{t=(sessionStorage.getItem(KEY)||'0|0').split('|').map(Number)}catch(e){}if(free()&&!(t[0]===nv&&Date.now()-t[1]<90000)){go();return}if(!btn){btn=document.createElement('button');btn.type='button';btn.id='updB';btn.style.cssText='display:block;width:100%;min-height:44px;margin:6px 0;padding:8px 12px;border:0;border-radius:10px;background:#2f8f4e;color:#fff;font-weight:700;font-size:15px;font-family:inherit;cursor:pointer';btn.textContent='Saiu versão nova: toque para atualizar';btn.onclick=go;before.before(btn)}};
+ const ask=async()=>{if(document.hidden||busy)return;try{const r=await fetch(location.pathname+'?v='+Date.now(),{method:'HEAD',cache:'no-store'}),m=Date.parse(r.headers.get('last-modified')||'');if(r.ok&&m>born+1500){nv=m;act()}}catch(e){}};
+ ask();document.addEventListener('visibilitychange',()=>{if(!document.hidden)ask()});addEventListener('pageshow',e=>{if(e.persisted)ask()});setInterval(()=>{if(seen())ask()},60000)};
+UPD(()=>!running&&!started&&!NET&&!sala&&!editing&&!(document.activeElement&&document.activeElement.tagName==='INPUT'),()=>!$('menu').hidden,$('go'));
 }
 </script>
 </body>
