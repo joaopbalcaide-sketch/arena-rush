@@ -22,7 +22,7 @@ Os 48 labirintos testados tinham solução. Quem sabe o caminho leva uns 2,6 min
 Só a ideia; nada de código, personagem ou lugar de fora. Em ordem de proveito para o esforço.
 1. Luz de cada lâmpada calculada uma vez, no começo, respeitando as paredes: mais bonito e mais leve no celular.
 2. Cada perigo tem um som próprio, que ensina o que fazer. O som vem sempre antes do susto.
-3. Agachar para andar quieto; correr chama o Frank de longe. Mostrar um sinal pequeno de quanto barulho a pessoa faz.
+3. Agachar para andar quieto; correr chama o Frank de longe. FEITO: a barra Barulho mostra quanto a pessoa está fazendo.
 4. Quem demora demais no esconderijo ouve respiração e tem de sair.
 5. Amigo pego fica caído e pode ser levantado, com o Frank por perto.
 6. Lanterna com bateria e pilhas pelo caminho; segurar a luz no Frank faz ele recuar por pouco tempo.
@@ -30,7 +30,7 @@ Só a ideia; nada de código, personagem ou lugar de fora. Em ordem de proveito 
 8. Tarefa que muda o lugar: ligar a bomba e ver a piscina esvaziar, religar a força de um setor.
 9. Telefones diferentes tocando pelo mapa, que é preciso atender para abrir a saída.
 10. Reflexo no espelho atrasado um segundo.
-11. Legenda dos sons, para jogar sem fone.
+11. FEITO: Legenda dos sons, para jogar sem fone. Opção no menu, desligada por padrão; diz o som e o lado.
 12. Modo ao contrário: um amigo joga de Frank contra os outros.
 13. Salas grandes de descanso entre os corredores, para o medo subir e descer.
 

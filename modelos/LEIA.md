@@ -6,3 +6,4 @@ Vieram do Poly Haven (https://polyhaven.com), licença CC0: uso livre, sem exigi
 - As outras armas são montadas por código em `index.html` (`ARMA`), com metal e madeira de foto. Nunca usar nome ou marca de arma real.
 - `plantas.webp`: folhas, galhos e cascas da Corrida em uma imagem só. As árvores são montadas em `kart.html` (`Planta`: `abeto`, `palma`, `folhosa`, `samambaia`, `moita`).
 - `corrida.bin` + `corrida.bin.json` e `pedras.jpg`: três pedras e o asteroide, em cinza; o tema da pista dá a cor (`rochas`).
+- `casas.jpg`: reboco, tábua e telha em uma imagem só, um em cada cor (vermelho, verde, azul). Reboco e tábua são fotos do Poly Haven; o desenho da telha foi feito por código.

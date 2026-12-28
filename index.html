@@ -2769,7 +2769,7 @@ function hurtPlayer(d,src){
  P.hp-=d;P.since=0;dmgA=0.8;sfx('hurt');
  const a=Math.atan2(-(src.pos.x-P.pos.x),-(src.pos.z-P.pos.z))-P.yaw;
  $('ind').style.transform=`rotate(${-a}rad)`;indA=1;
- if(P.hp<=0){P.hp=0;P.dead=isB()?1e6:cfg.mode==='x1'?1:3;P.deadT=0;P.wm=null;P.act='';P.actOn=false;P.burst=0;P.deaths++;P.streak=0;P.armor=0;P.aimOn=false;$('killer').textContent=src.self?'você mesmo':src.name;$('dead').hidden=false;$('dead').classList.toggle('nr',isB());
+ if(P.hp<=0){P.hp=0;P.dead=isB()?1e6:cfg.mode==='x1'?1:3;P.deadT=0;P.wm=null;P.kb=src.self?null:src.ref?entOf(src.ref):src.g&&src.pos?src:null;P.act='';P.actOn=false;P.burst=0;P.deaths++;P.streak=0;P.armor=0;P.aimOn=false;$('killer').textContent=src.self?'você mesmo':src.name;$('dead').hidden=false;$('dead').classList.toggle('nr',isB());
   const how=src.weapon||'Fuzil';
   if(NET&&!NET.host)netEv('d',src.self?'self':String(src.ref||''),how,0);
   else{const k=src.self?null:src.ref?entOf(src.ref):src;if(k&&!k.me){k.kills=(k.kills|0)+1;scoreKill(k)}feedKill(k||PE,how,PE,false,false)}
@@ -3437,7 +3437,8 @@ function frame(now){
  P.adsA+=((P.ads?1:0)-P.adsA)*Math.min(1,dt*14);
  const tf=P.ads?(W().scope?W().fov||22:55):75+P.sprintA*8;
  if(Math.abs(camera.fov-tf)>0.05){camera.fov+=(tf-camera.fov)*Math.min(1,dt*14);camera.updateProjectionMatrix()}
- if(RP&&RP.on&&RP.kp){const rem=RP.end-RP.u;chase(RP.kp,RP.K.v.me?RP.ghost:RP.K.v,clamp(1-(rem-200)/1300,0,1))}else if(!RP&&started&&specOn()){const t=specT();if(t)chase(t,null,0)}else if(!RP&&mate())chase(mate(),null,0)
+ if(RP&&RP.on&&RP.kp){const rem=RP.end-RP.u;chase(RP.kp,RP.K.v.me?RP.ghost:RP.K.v,clamp(1-(rem-200)/1300,0,1))}else if(!RP&&started&&specOn()){const t=specT();if(t)chase(t,null,0)}else if(!RP&&mate())chase(mate(),null,0);
+ else if(!RP&&!M_.over&&!isB()&&cfg.mode!=='x1'&&P.dead>0&&P.dead<2.4&&P.kb&&!P.kb.me&&P.kb.g&&P.kb.g.visible&&!(P.kb.dead>0))chase(P.kb,P,clamp((2.4-P.dead)*2,.4,1));
  sky.position.copy(camera.position);
  // arma: recuo, recarga, troca, corrida, balanço
  const rl=P.reload>0?Math.sin((P.relTot-P.reload)/P.relTot*Math.PI):0;

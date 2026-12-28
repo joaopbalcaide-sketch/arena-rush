@@ -46,7 +46,7 @@ Só a ideia; nada de código, nome ou mapa de fora. Em ordem de proveito para o 
 1. Se o anfitrião sair, outro jogador assume e a partida continua. Celular passa a vez quando a pessoa troca de aplicativo, e computador tem preferência.
 2. Segundo caminho para a sala quando a ligação direta falha (4G e 5G), para não depender de um serviço só.
 3. O anfitrião confere o tiro pelo que o atirador via naquele instante, para o amigo com internet lenta também acertar.
-4. Ver a morte pelos olhos de quem matou enquanto espera voltar.
+4. FEITO: ver quem matou, por trás do ombro, enquanto espera voltar (`P.kb`). Fora do X1 e da bomba, para não entregar posição.
 5. Entrar com a partida em andamento no lugar de um bot, com alguns segundos de proteção.
 6. Votação do próximo mapa no fim; só pessoas votam.
 7. Ficar caído antes de morrer, com o parceiro levantando, em modo de times de poucas pessoas.

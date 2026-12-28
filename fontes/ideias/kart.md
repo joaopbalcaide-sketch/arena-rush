@@ -24,13 +24,14 @@
 
 ## Próximo passo do realismo
 - Feito: árvores, folhagens, pedras e asteroides com foto real (`modelos/plantas.webp`, `pedras.jpg`, `corrida.bin`). Se não carregar, vale o desenho antigo.
-- Casas, barracas, cactos, cogumelos e enfeites ainda têm cara de desenho.
+- Feito: casas da Praia, chalés da Serra, vila e ponte do Cânion e ruínas da Selva com reboco, tábua e telha de foto (`Casa`, `modelos/casas.jpg`).
+- Barracas, cactos, cogumelos, arquibancada e enfeites ainda têm cara de desenho.
 - Luz calculada antes, para sombras suaves no telefone.
 
 ## Ideias vindas de outros projetos abertos (dezembro de 2026)
 Só a ideia; nada de código, nome ou pista de fora. Em ordem de proveito para o esforço.
 1. Medir se quem faz drift dá a volta mais rápido, e em quais curvas. Se só uma curva compensa, ajustar as outras.
-2. Ligar um drift no outro: se a curva seguinte vem logo, a carga continua por uns 2 segundos.
+2. FEITO: ligar um drift no outro. Entrando em outro drift em até 0,9 s, parte da carga continua (`k.em`, `k.et`). O carro também inclina no drift.
 3. Turbo no tempo certo: tocar de novo num ponto da barra dá um pouco mais.
 4. Pulo grande com câmera lenta muito curta, câmera abrindo e sombra marcando onde vai cair.
 5. Depois da chegada, melhores momentos da corrida em 3 ou 4 cenas curtas, que dá para pular.
