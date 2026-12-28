@@ -39,6 +39,10 @@
 17. Céu com nuvens andando e poeira nos raios de sol.
 18. Mapa de neve original.
 
+## Super realismo
+- Feito: paredes, chão, caixotes e céu de foto real (Poly Haven, CC0), em `fotos/`, com versão leve em `fotos/p/`.
+- Falta: armas mais detalhadas em 3D e luz calculada antes.
+
 ## Só para pensar, não fazer ainda
 - Mapa que vai quebrando com tiros: decidir o que quebra, com quantos tiros, e lembrar que todos na sala precisam ver o mesmo estrago, os bots mudam de caminho e pesa no celular.
 - Mapa grande de parque de diversões para modos de time: bate-bate com carrinhos como cobertura, barracas formando corredores, carrossel, plataforma da montanha-russa. Sempre original.

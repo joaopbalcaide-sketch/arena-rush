@@ -11,10 +11,16 @@
 - Largada turbo, vácuo, moedas, aviso de ataque, ajuda de direção, recordes e fantasma (só sem bots).
 - Nas salas, cada aparelho calcula o próprio kart e quem criou cuida dos bots e do placar.
 - Visual realista: carros esportivos, neve e rua molhada com reflexo, neon com brilho, serras, céu e chuva. Opção Visual em Ajustes: Auto, Bonito ou Leve; computador fraco desce sozinho.
+- Chão, asfalto, pedra e nuvens de foto real (Poly Haven, CC0), em `fotos/c/`; a foto dá o detalhe e o `TEMA` dá a cor. O céu também reflete na lataria.
+- Carros com marca inventada (`MARCA_`): escudo no capô e nome cromado atrás. Nunca copiar modelo ou logo real.
 - Novato simulado chega em 4º ou 5º no Normal e em 2º no Fácil.
 
 ## Falta
 - Testar em celulares de verdade: peso, direção e salas.
+
+## Próximo passo do realismo
+- Árvores, casas, pedras e enfeites ainda têm cara de desenho: trocar por modelos 3D livres (CC0) ou refazer.
+- Luz calculada antes, para sombras suaves no telefone.
 
 ## Ideias que sobraram
 1. Segurar o item atrás do kart como defesa.
