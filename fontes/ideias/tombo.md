@@ -9,12 +9,17 @@ Jogo de provas curtas com bonecos de teste, até 8 pessoas (amigos e bots).
 - Quem cai vira o canhão de espuma e atira em quem ficou.
 - Bots em três níveis. Salas com amigos por código ou link; quem sai vira bot e quem chega entra na próxima prova.
 
+## Feito (28/12/2026)
+- Sétima prova: Cobertura, briga no topo de um prédio em obra à noite. Três socos apagam o boneco por um tempo; dá para agarrar, erguer e arremessar; quem está preso aperta sem parar para se soltar; dá para escalar paredes e se segurar na beirada por 5 segundos. A viga do guindaste atravessa o meio e as lajes da borda caem.
+- Botão "Só Cobertura" para jogar apenas ela.
+
 ## Como funciona
+- Na briga, o aparelho de quem foi agarrado decide se ele está preso.
 - Cada prova depende só do tempo e do sorteio, por isso é igual em todos os aparelhos.
 - Cada aparelho cuida do próprio boneco; quem criou a sala cuida dos bots, da carga, dos pontos e do resultado.
 
 ## Falta
-- Testar em celulares de verdade e com amigos pela internet.
+- Testar com amigos pela internet (no celular do dono do projeto rodou bem) e testar a Cobertura em celular de verdade.
 
 ## Ideias
 - Provas em dupla ou em times.
