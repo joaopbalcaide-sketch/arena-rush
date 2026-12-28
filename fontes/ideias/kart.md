@@ -16,13 +16,15 @@
 - Visual realista: carros esportivos, neve e rua molhada com reflexo, neon com brilho, serras, céu e chuva. Opção Visual em Ajustes: Auto, Bonito ou Leve; computador fraco desce sozinho.
 - Chão, asfalto, pedra e nuvens de foto real (Poly Haven, CC0), em `fotos/c/`; a foto dá o detalhe e o `TEMA` dá a cor. O céu também reflete na lataria.
 - Carros com marca inventada (`MARCA_`): escudo no capô e nome cromado atrás. Nunca copiar modelo ou logo real.
+- Robô parado na borda desiste do atalho e, se continuar parado 3 segundos, volta para a pista.
 - Novato simulado chega em 4º ou 5º no Normal e em 2º no Fácil.
 
 ## Falta
 - Testar em celulares de verdade: peso, direção e salas.
 
 ## Próximo passo do realismo
-- Árvores, casas, pedras e enfeites ainda têm cara de desenho: trocar por modelos 3D livres (CC0) ou refazer.
+- Feito: árvores, folhagens, pedras e asteroides com foto real (`modelos/plantas.webp`, `pedras.jpg`, `corrida.bin`). Se não carregar, vale o desenho antigo.
+- Casas, barracas, cactos, cogumelos e enfeites ainda têm cara de desenho.
 - Luz calculada antes, para sombras suaves no telefone.
 
 ## Ideias vindas de outros projetos abertos (dezembro de 2026)
