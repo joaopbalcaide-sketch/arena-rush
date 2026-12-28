@@ -14,6 +14,8 @@
 - iPhone não aceita tela cheia em site: a saída é adicionar à Tela de Início.
 - Visual: sujeira e desgaste calculados no mundo (`suja`), sombra de contato por andar (`fazAtlas`), luz e céu por mapa (`CEUM`), noite com chuva e chão molhado nos mapas abertos, halos, armas gastas (`gasta`), marca de tiro por tipo de parede (`bate`) e som de bala passando (`zun`). Textura nova feita por código precisa entrar em `healTex()`.
 - Segunda leva do visual: sol mais forte, reboco descascado com tijolo por baixo (`tijo`, quantidade por mapa em `CASCA`), rachaduras (`CRK`), enfeites sem colisão nas paredes (`enfeita`), tecido dos soldados (`tecido`) e peças das armas (`pecas`). No modo Leve a sombra do cenário é desenhada uma vez só (`sombraFixa`).
+- Quando o jogador mata alguém, o número do dano, a marca do centro e o som mudam (`abateu`): vermelho é só para quem morreu; tiro na cabeça é amarelo.
+- Lugar de teto baixo: o boneco agacha sozinho e nunca é empurrado através da parede (fim de `updatePlayer`).
 - Se as casas ficarem pretas em algum Android, a correção está em `healTex()`.
 
 ## Falta testar
@@ -41,7 +43,8 @@
 
 ## Super realismo
 - Feito: paredes, chão, caixotes e céu de foto real (Poly Haven, CC0), em `fotos/`, com versão leve em `fotos/p/`.
-- Falta: armas mais detalhadas em 3D e luz calculada antes.
+- Feito: armas com forma, metal e madeira reais (`ARMA`, `REAL`), caixotes e tambores reais nos mapas (`caixas`, `OBJS`), em `modelos/`. Se o modelo não carregar, vale o desenho antigo.
+- Falta: granadas, bonecos e luz calculada antes.
 
 ## Só para pensar, não fazer ainda
 - Mapa que vai quebrando com tiros: decidir o que quebra, com quantos tiros, e lembrar que todos na sala precisam ver o mesmo estrago, os bots mudam de caminho e pesa no celular.

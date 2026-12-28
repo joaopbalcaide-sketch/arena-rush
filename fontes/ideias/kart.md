@@ -8,7 +8,8 @@
 - 9 pistas, em `TEMA`: Praia, Cidade à noite, Fábrica maluca, Serra nevada, Selva perdida, Vulcão, Cânion dourado, Fundo do mar e Estação espacial. Todas com pulo, atalho e um perigo próprio.
 - 11 itens: turbo, coco, escudo, bola, gaivota, óleo, falcão, caixa falsa, tinta, ímã e choque. Dá para guardar um segundo.
 - Pulinho para entrar no drift; quanto mais tempo, maior o turbo. DRIFT no ar faz manobra.
-- Largada turbo, vácuo, moedas, aviso de ataque, ajuda de direção, recordes e fantasma (só sem bots).
+- Largada turbo, vácuo, aviso de ataque, ajuda de direção, recordes e fantasma (só sem bots).
+- Moedas: a cada 10, um turbo na hora, com aviso na tela, e a conta recomeça.
 - Nas salas, cada aparelho calcula o próprio kart e quem criou cuida dos bots e do placar.
 - Visual realista: carros esportivos, neve e rua molhada com reflexo, neon com brilho, serras, céu e chuva. Opção Visual em Ajustes: Auto, Bonito ou Leve; computador fraco desce sozinho.
 - Chão, asfalto, pedra e nuvens de foto real (Poly Haven, CC0), em `fotos/c/`; a foto dá o detalhe e o `TEMA` dá a cor. O céu também reflete na lataria.

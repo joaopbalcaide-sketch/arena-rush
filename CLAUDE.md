@@ -25,7 +25,7 @@ Cada página é completa e é **o arquivo que vale**: mude direto nela. Tudo usa
 - O repositório e o site são públicos: não colocar dados pessoais, senhas nem trechos de conversas.
 - Pedido claro: fazer ou anotar direto, sem pedir para repetir.
 - Visual em duas versões, escolhidas sozinhas: completo no computador (`VIS` na Corrida, `VT` no Terror e no tiro) e adaptado no celular, sem travar. A diferença é só visual: o que se enxerga do inimigo, a velocidade e a pista são iguais.
-- Fotos de materiais em `fotos/` (origem e licença em `fotos/LEIA.md`): só material de uso livre, sempre com versão leve para o telefone.
+- Fotos de materiais em `fotos/` (origem e licença em `fotos/LEIA.md`): só material de uso livre, sempre com versão leve para o telefone. O mesmo vale para os modelos 3D em `modelos/` (`modelos/LEIA.md`).
 - Tem de rodar liso em celular. Testes curtos, para economizar uso.
 - Manter em todas as páginas o bloco de atualização automática (UPD, cópia em `fontes/upd_snip.js`).
 - Tiro: o modo Troca de arma tem sempre TODAS as armas. Mapa que quebra: só ideia, não fazer ainda.
