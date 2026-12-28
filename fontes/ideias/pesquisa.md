@@ -21,5 +21,9 @@ Lidos em dezembro de 2026, só a apresentação de cada um, para tirar ideias. N
 - winchxyz/vesper-street e bridge-mind/bridge-horror-house: lanterna que segura o monstro, chiado de rádio.
 - dani685322/Unknown-Hotel, webdevcody/survive-the-night-fps, dirien/backrooms, baysaI/almost-there, einncodes/FlooDead-ThreeJS-Horror-Game-, SimonSaysGiveMeSmile/SCP3008.
 
+## Festa entre amigos (base do Tombo)
+- Leituras: gamesradar.com/best-party-games, beebom.com/games-to-play-with-friends, inverse.com/gaming/lego-party-interview, gamebrief.net/blog/browser-games-to-play-with-friends-2026. O que ficou: rodadas curtas, física engraçada, regra que se entende em uma frase, ninguém esperando depois de perder, entrar por link.
+- axelromero99/motumbo, grep-many/wemble-guys, lbcrv/boneyard, Hartwich/Open-Party-Lab, H-XX-D/afterlight-paper-party: vistos só pela apresentação.
+
 ## Desempenho
 - iErcann/NotBlox (PERFORMANCE.md): uma luz só com sombra, menos de 200 desenhos por quadro, sombra parada quando o cenário não muda.

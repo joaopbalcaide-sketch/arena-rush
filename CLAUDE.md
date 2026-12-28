@@ -4,9 +4,10 @@ Jogos de navegador feitos em grupo. Quem pede as mudanças pode nunca ter progra
 
 ## O que é
 Site: https://joaopbalcaide-sketch.github.io/arena-rush/ (celular Android, iPhone e computador).
-- `index.html`: menu de entrada (Multiplayer, Terror, Corrida) e o jogo de tiro.
+- `index.html`: menu de entrada (Multiplayer, Terror, Corrida, Tombo) e o jogo de tiro.
 - `terror.html`: Terror, labirinto com o Frank.
 - `kart.html`: Corrida (o jogo mudou de nome; o endereço e os nomes internos continuam `kart`).
+- `tombo.html`: Tombo, provas curtas com bonecos de teste num galpão com piscina de espuma, até 8 pessoas.
 
 Cada página é completa e é **o arquivo que vale**: mude direto nela. Tudo usa Three.js r128 e PeerJS (salas entre amigos, sem servidor próprio e sem custo).
 
@@ -30,4 +31,5 @@ Cada página é completa e é **o arquivo que vale**: mude direto nela. Tudo usa
 - Manter em todas as páginas o bloco de atualização automática (UPD, cópia em `fontes/upd_snip.js`).
 - Tiro: o modo Troca de arma tem sempre TODAS as armas. Mapa que quebra: só ideia, não fazer ainda.
 - Kart: todos os karts iguais em velocidade, peso e batida; só o visual muda. Sempre 3 voltas. Sem música. Sem item de troca de lugar.
+- Tombo: todos os bonecos iguais em velocidade, pulo e empurrão; só o visual muda. Provas curtas, sem música, e quem cai continua jogando no canhão de espuma.
 - Terror: lugares que poderiam existir, sem móveis gigantes, sem música; o tamanho Completo no Normal não muda sem combinar.
