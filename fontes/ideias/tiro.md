@@ -41,6 +41,21 @@
 17. Céu com nuvens andando e poeira nos raios de sol.
 18. Mapa de neve original.
 
+## Ideias vindas de outros projetos abertos (dezembro de 2026)
+Só a ideia; nada de código, nome ou mapa de fora. Em ordem de proveito para o esforço.
+1. Se o anfitrião sair, outro jogador assume e a partida continua. Celular passa a vez quando a pessoa troca de aplicativo, e computador tem preferência.
+2. Segundo caminho para a sala quando a ligação direta falha (4G e 5G), para não depender de um serviço só.
+3. O anfitrião confere o tiro pelo que o atirador via naquele instante, para o amigo com internet lenta também acertar.
+4. Ver a morte pelos olhos de quem matou enquanto espera voltar.
+5. Entrar com a partida em andamento no lugar de um bot, com alguns segundos de proteção.
+6. Votação do próximo mapa no fim; só pessoas votam.
+7. Ficar caído antes de morrer, com o parceiro levantando, em modo de times de poucas pessoas.
+8. Bots que escutam tiro e passos e vão investigar; bots que olham para os lados e hesitam, para parecer gente; nota de perigo nos caminhos onde já morreram.
+9. Modo contaminação: um começa contaminado e cada vítima passa para o lado dele.
+10. Som de passo conforme o chão, eco conforme o tamanho do lugar.
+11. Tela de conexão para achar defeito: tempo de resposta de cada um.
+12. Mostrar Celular ou PC ao lado do nome.
+
 ## Super realismo
 - Feito: paredes, chão, caixotes e céu de foto real (Poly Haven, CC0), em `fotos/`, com versão leve em `fotos/p/`.
 - Feito: armas com forma, metal e madeira reais (`ARMA`, `REAL`), caixotes e tambores reais nos mapas (`caixas`, `OBJS`), em `modelos/`. Se o modelo não carregar, vale o desenho antigo.

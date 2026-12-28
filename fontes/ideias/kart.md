@@ -25,6 +25,21 @@
 - Árvores, casas, pedras e enfeites ainda têm cara de desenho: trocar por modelos 3D livres (CC0) ou refazer.
 - Luz calculada antes, para sombras suaves no telefone.
 
+## Ideias vindas de outros projetos abertos (dezembro de 2026)
+Só a ideia; nada de código, nome ou pista de fora. Em ordem de proveito para o esforço.
+1. Medir se quem faz drift dá a volta mais rápido, e em quais curvas. Se só uma curva compensa, ajustar as outras.
+2. Ligar um drift no outro: se a curva seguinte vem logo, a carga continua por uns 2 segundos.
+3. Turbo no tempo certo: tocar de novo num ponto da barra dá um pouco mais.
+4. Pulo grande com câmera lenta muito curta, câmera abrindo e sombra marcando onde vai cair.
+5. Depois da chegada, melhores momentos da corrida em 3 ou 4 cenas curtas, que dá para pular.
+6. Dirigir inclinando o celular, como opção.
+7. Correr a pista ao contrário, com recorde separado (dobra as pistas quase de graça).
+8. Modo contra o relógio aberto no menu, com o fantasma.
+9. Ajuda aos bots em duas partes: uma para não deixar a pessoa sozinha, outra para o pelotão não se espalhar.
+10. Carro mergulha ao frear e senta ao acelerar, só no visual.
+11. Aves, bandeiras e público mexendo, sem peso.
+12. Mostrar a subida e a descida da pista em um desenho pequeno, só nas pistas de serra.
+
 ## Ideias que sobraram
 1. Segurar o item atrás do kart como defesa.
 2. Modo batalha em arena com os itens.
