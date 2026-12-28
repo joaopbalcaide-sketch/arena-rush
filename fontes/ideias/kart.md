@@ -2,6 +2,7 @@
 
 ## Como está
 - Até 10 na corrida, entre pessoas e bots (Fácil, Normal e Difícil, números em `NIV`). Corrida avulsa ou campeonato com 3 ou mais rodadas e escolha dos mapas.
+- Tela de montar a corrida: um cartão com foto por pista (`pistas/0.jpg` a `8.jpg`, tiradas do próprio jogo; refazer se a pista mudar muito) e o resto dentro de Opções. No campeonato, a ordem dos toques é a ordem das rodadas.
 - Pontos: 10 para o 1º, 9 para o 2º, até 1 para o 10º. Pódio no fim.
 - 10 pilotos: Braga, Sombra, Dez, Foguete, Maré, Gelinho, Dona Zilda, Ventania, Purpurina e Graxa.
 - 9 pistas, em `TEMA`: Praia, Cidade à noite, Fábrica maluca, Serra nevada, Selva perdida, Vulcão, Cânion dourado, Fundo do mar e Estação espacial. Todas com pulo, atalho e um perigo próprio.

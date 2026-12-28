@@ -13,6 +13,7 @@
 - Botões do celular com posição própria (`LAY0`) e 40% de transparência; dá para mudar em Ajustes.
 - iPhone não aceita tela cheia em site: a saída é adicionar à Tela de Início.
 - Visual: sujeira e desgaste calculados no mundo (`suja`), sombra de contato por andar (`fazAtlas`), luz e céu por mapa (`CEUM`), noite com chuva e chão molhado nos mapas abertos, halos, armas gastas (`gasta`), marca de tiro por tipo de parede (`bate`) e som de bala passando (`zun`). Textura nova feita por código precisa entrar em `healTex()`.
+- Segunda leva do visual: sol mais forte, reboco descascado com tijolo por baixo (`tijo`, quantidade por mapa em `CASCA`), rachaduras (`CRK`), enfeites sem colisão nas paredes (`enfeita`), tecido dos soldados (`tecido`) e peças das armas (`pecas`). No modo Leve a sombra do cenário é desenhada uma vez só (`sombraFixa`).
 - Se as casas ficarem pretas em algum Android, a correção está em `healTex()`.
 
 ## Falta testar
