@@ -10,6 +10,7 @@
 - Pulinho para entrar no drift; quanto mais tempo, maior o turbo. DRIFT no ar faz manobra.
 - Largada turbo, vácuo, aviso de ataque, ajuda de direção, recordes e fantasma (só sem bots).
 - Carro bate em carro (`encontrao`): contorno do tamanho da lataria, igual para todos, com empurrão, troca de velocidade, faísca e som.
+- Atalhos: saem e voltam deitados, a uns 20 graus da pista, só com curva aberta (raio de 21 m ou mais). Em `TEMA.at`, `n` diz onde sai e volta e `g` é arco, reta, arco. A rampa só começa depois que o atalho se separa da pista.
 - Moedas: a cada 10, um turbo na hora, com aviso na tela, e a conta recomeça.
 - Nas salas, cada aparelho calcula o próprio kart e quem criou cuida dos bots e do placar.
 - Visual realista: carros esportivos, neve e rua molhada com reflexo, neon com brilho, serras, céu e chuva. Opção Visual em Ajustes: Auto, Bonito ou Leve; computador fraco desce sozinho.
