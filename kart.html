@@ -75,6 +75,13 @@ canvas#c{position:fixed;left:0;top:0;display:block;touch-action:pan-y}
 @media (max-height:420px){#ui.larga #res{display:block;font-size:14px}#ui.larga .pe{padding:6px 16px 8px}#ui.larga #lg,#bo{min-height:46px}#ui.larga #topo .vt{min-height:40px}#tipo .seg button{min-height:46px}#ui.larga{gap:6px}}
 @media (orientation:portrait){.fotos.seg{grid-template-columns:repeat(2,minmax(0,1fr))}.op{grid-template-columns:minmax(0,1fr);gap:8px}#ui.larga .pe{flex-wrap:wrap}#ui.larga #res{flex:1 0 100%;order:-1}#ui.larga #lg{flex:1}}
 @media (min-width:1000px) and (min-height:700px){.fotos b{font-size:21px}}
+/* tela de montar a corrida: medidas menores */
+#tipo .seg{flex:0 1 330px}#tipo .seg button{min-height:42px;font-size:15.5px}#lr{font-size:15px;gap:9px}#lr .num button,.op .num button{width:44px;height:42px;font-size:21px}.op output,#lr output{font-size:20px;min-width:32px}
+#dir #lpt,#ops h2{font-size:16px;margin:2px 0 7px}#ops:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}#ops h2{grid-column:1/-1}.op{grid-template-columns:118px minmax(0,1fr);gap:10px;padding:8px 0}.op>span{font-size:15px;line-height:1.15}.op small{font-size:12px;line-height:1.15}.op .seg button{min-height:42px;font-size:14px;padding:3px 4px}
+@media (orientation:landscape){.fotos.seg{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (max-width:950px){.fotos b{font-size:15px}.fotos button[data-o]:not([data-o=""])::after{right:5px;top:5px;min-width:30px;padding:1px 6px;font-size:15px}}
+@media (max-height:480px) and (orientation:landscape){#ui.larga{gap:4px;padding-top:max(5px,env(safe-area-inset-top));padding-bottom:max(5px,env(safe-area-inset-bottom))}#ui.larga #topo .vt{min-height:36px}#ui.larga #dir{padding:7px 12px 0;gap:5px}#tipo{gap:4px 16px}#tipo .seg button,#lr .num button{min-height:36px;height:36px;font-size:14px}#lr{font-size:14px}#dir #lpt{font-size:13.5px;margin:0 0 4px}.fotos.seg{gap:6px}.seg.fotos button{border-width:2px;padding-bottom:4px;border-radius:10px}.fotos b{font-size:13.5px;padding:3px 8px 0}.fotos small{display:none}.fotos img,.fotos i{aspect-ratio:auto;height:clamp(46px,calc((100vh - 236px)/2),130px);height:clamp(46px,calc((100dvh - 236px)/2),130px)}.fotos i{font-size:40px}#ops h2{display:none}.op{padding:5px 0}.op .seg button,.op .num button{min-height:40px;height:40px}#ops .op:nth-of-type(-n+2){border-top:0}#ui.larga .pe{padding:4px 12px 5px;margin:auto -12px 0}#ui.larga #lg,#bo{min-height:40px;font-size:16px}#ui.larga #res{font-size:13px}}
+@media (orientation:portrait){#ops:not([hidden]){grid-template-columns:minmax(0,1fr)}.op{grid-template-columns:118px minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -92,7 +99,7 @@ canvas#c{position:fixed;left:0;top:0;display:block;touch-action:pan-y}
     <div class="op"><span>Itens <small>caixas com poderes</small></span><div class="seg" data-k="it"><button data-v="1">Com itens</button><button data-v="0">Sem itens</button></div></div>
     <div class="op"><span>Direção <small>a ajuda segura o carro na pista</small></span><div class="seg" data-k="aj"><button data-v="0">Livre</button><button data-v="1">Com ajuda</button></div></div>
     <div class="op" id="la"><span>Acelerar</span><div class="seg" data-k="ac"><button data-v="0">Sozinho</button><button data-v="1">Com botão</button></div></div>
-    <div class="op"><span>Visual</span><div class="seg" data-k="gf"><button data-v="0">Automático</button><button data-v="1">Bonito</button><button data-v="2">Leve</button></div></div></div>
+    <div class="op"><span>Visual</span><div class="seg" data-k="gf"><button data-v="0">Auto</button><button data-v="1">Bonito</button><button data-v="2">Leve</button></div></div></div>
    <div class="pe"><button class="vt" id="bo" aria-expanded="false">Opções</button><p id="res"></p><button class="go" id="lg">Largada</button></div></section>
   <section id="s4" hidden style="display:contents"><h2>Jogar com amigos</h2>
    <div id="sn"><button class="go" id="cs">Criar uma sala</button><p>Ou entre na sala de um amigo:</p><div class="pe2"><input id="ci" maxlength="5" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="Código" aria-label="Código da sala"><button class="vt" id="en">Entrar</button></div></div>
