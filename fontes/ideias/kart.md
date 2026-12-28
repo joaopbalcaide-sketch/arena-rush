@@ -1,0 +1,25 @@
+# Kart (kart.html)
+
+## Como está
+- Até 10 na corrida, entre pessoas e bots (Fácil, Normal e Difícil, números em `NIV`). Corrida avulsa ou campeonato com 3 ou mais rodadas e escolha dos mapas.
+- Pontos: 10 para o 1º, 9 para o 2º, até 1 para o 10º. Pódio no fim.
+- 10 pilotos: Braga, Sombra, Dez, Foguete, Maré, Gelinho, Dona Zilda, Ventania, Purpurina e Graxa.
+- 9 pistas, em `TEMA`: Praia, Cidade à noite, Fábrica maluca, Serra nevada, Selva perdida, Vulcão, Cânion dourado, Fundo do mar e Estação espacial. Todas com pulo, atalho e um perigo próprio.
+- 11 itens: turbo, coco, escudo, bola, gaivota, óleo, falcão, caixa falsa, tinta, ímã e choque. Dá para guardar um segundo.
+- Pulinho para entrar no drift; quanto mais tempo, maior o turbo. DRIFT no ar faz manobra.
+- Largada turbo, vácuo, moedas, aviso de ataque, ajuda de direção, recordes e fantasma (só sem bots).
+- Nas salas, cada aparelho calcula o próprio kart e quem criou cuida dos bots e do placar.
+- Novato simulado chega em 4º ou 5º no Normal e em 2º no Fácil.
+
+## Falta
+- Testar em celulares de verdade: peso, direção e salas.
+- O menu do `index.html` ainda diz "6 pistas"; são 9.
+
+## Ideias que sobraram
+1. Segurar o item atrás do kart como defesa.
+2. Modo batalha em arena com os itens.
+3. Curvas mais longas na Selva, para o drift valer a pena.
+4. Vulcão é longo para novato (3 min 30 s). O combinado é sempre 3 voltas; só pensar.
+5. Sugerir virar o celular quando está em pé.
+6. Carinhas entre amigos durante a corrida.
+7. Cores de kart como prêmio por vitória, só visual.

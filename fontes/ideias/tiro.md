@@ -1,0 +1,42 @@
+# Jogo de tiro (index.html)
+
+## Como está
+- Até 12 pessoas no total e 6 por time, contando bots. Níveis: Fácil, Normal, Difícil e Expert (números em `diffs`).
+- Mapas: Complexo, Galpão (id interno `vila`), Castelo (id `cidadela`), Metrô, Morro e Escola. X1 usa Morro ou Escola. Dia e noite.
+- Modos: Mata-mata em times, Todos contra todos, Dominação, Troca de arma, X1 (até 10) e Bomba.
+- Guardados, fora do menu: Captura de Bandeira (`ctf`) e Zona Quente (`zona`). O código continua; para voltar, repor as opções no select `mode` e tirar da lista `GUARD`.
+- 10 segundos sem atirar mostra a pessoa no mapa, menos na Bomba. Quem atira também aparece.
+- Final Kill mostra o time que venceu. Modo zoeira desligado por padrão. Sem vozes.
+- Faca tira 40. Queda de 7,5 m tira 50, no máximo 70, e nunca mata sozinha. Drone dura 30 s.
+- Troca de arma e X1 não têm granada nem killstreak. A bazuca não entra no X1.
+- Convidado não vê Reiniciar nem muda a partida; entra direto quando o anfitrião aperta Jogar.
+- Botões do celular com posição própria (`LAY0`) e 40% de transparência; dá para mudar em Ajustes.
+- iPhone não aceita tela cheia em site: a saída é adicionar à Tela de Início.
+- Se as casas ficarem pretas em algum Android, a correção está em `healTex()`.
+
+## Falta testar
+- Celulares em redes diferentes, principalmente 4G e 5G. Se a sala falhar, avaliar um servidor TURN.
+
+## Ideias, por ordem de importância
+1. Partida curta demais: o Mata-mata até 30 dá menos de 2 minutos com 12 pessoas. Meta conforme o número de jogadores, ou escolha (30, 50, 75), e opção por tempo.
+2. Todos contra todos no Expert vira confusão (89 abates por minuto): meta maior e menos bots por padrão.
+3. Vibração do celular ao levar tiro, acertar e explodir.
+4. Ajuda de mira regulável no celular, separada para quadril e mira.
+5. Giroscópio opcional para mirar inclinando o celular.
+6. Controle de videogame por Bluetooth, nos três jogos.
+7. Evolução: nível, medalhas e pinturas de arma só visuais.
+8. Resumo da partida: precisão, melhor sequência, arma mais usada, quem mais te pegou.
+9. Três conjuntos de armas e granadas para trocar ao morrer.
+10. Campo de treino: alvos, distâncias e teste de botões.
+11. Desafios simples do dia.
+12. Comandos rápidos para amigos e bots (vem comigo, defende aqui).
+13. Medir se um lado leva vantagem no Morro e na Escola.
+14. Complexo é o mapa mais simples: merece a repaginada que Galpão e Castelo tiveram.
+15. Tetos marrons manchados em Metrô, Galpão e Escola: trocar por laje, forro ou telha.
+16. Paredes lisas com manchas repetidas em Morro e Escola: textura nova, cartazes, canos.
+17. Chuva ou neblina leve, além de dia e noite.
+18. Céu com nuvens andando e poeira nos raios de sol.
+
+## Só para pensar, não fazer ainda
+- Mapa que vai quebrando com tiros: decidir o que quebra, com quantos tiros, e lembrar que todos na sala precisam ver o mesmo estrago, os bots mudam de caminho e pesa no celular.
+- Mapa grande de parque de diversões para modos de time: bate-bate com carrinhos como cobertura, barracas formando corredores, carrossel, plataforma da montanha-russa. Sempre original.
