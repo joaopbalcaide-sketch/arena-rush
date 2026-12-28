@@ -1,4 +1,4 @@
-# Kart (kart.html)
+# Corrida (kart.html)
 
 ## Como está
 - Até 10 na corrida, entre pessoas e bots (Fácil, Normal e Difícil, números em `NIV`). Corrida avulsa ou campeonato com 3 ou mais rodadas e escolha dos mapas.
@@ -9,11 +9,11 @@
 - Pulinho para entrar no drift; quanto mais tempo, maior o turbo. DRIFT no ar faz manobra.
 - Largada turbo, vácuo, moedas, aviso de ataque, ajuda de direção, recordes e fantasma (só sem bots).
 - Nas salas, cada aparelho calcula o próprio kart e quem criou cuida dos bots e do placar.
+- Visual realista: carros esportivos, neve e rua molhada com reflexo, neon com brilho, serras, céu e chuva. Opção Visual em Ajustes: Auto, Bonito ou Leve; computador fraco desce sozinho.
 - Novato simulado chega em 4º ou 5º no Normal e em 2º no Fácil.
 
 ## Falta
 - Testar em celulares de verdade: peso, direção e salas.
-- O menu do `index.html` ainda diz "6 pistas"; são 9.
 
 ## Ideias que sobraram
 1. Segurar o item atrás do kart como defesa.
@@ -22,4 +22,7 @@
 4. Vulcão é longo para novato (3 min 30 s). O combinado é sempre 3 voltas; só pensar.
 5. Sugerir virar o celular quando está em pé.
 6. Carinhas entre amigos durante a corrida.
-7. Cores de kart como prêmio por vitória, só visual.
+7. Objetos leves que voam na batida (cones, placas), só enfeite.
+8. Clima por corrida: fim de tarde, noite, chuva ou neve na mesma pista.
+9. Replay curto da chegada.
+10. Cores de carro como prêmio por vitória, só visual.

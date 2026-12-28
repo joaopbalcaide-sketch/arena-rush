@@ -12,6 +12,7 @@
 - Convidado não vê Reiniciar nem muda a partida; entra direto quando o anfitrião aperta Jogar.
 - Botões do celular com posição própria (`LAY0`) e 40% de transparência; dá para mudar em Ajustes.
 - iPhone não aceita tela cheia em site: a saída é adicionar à Tela de Início.
+- Visual: sujeira e desgaste calculados no mundo (`suja`), sombra de contato por andar (`fazAtlas`), luz e céu por mapa (`CEUM`), noite com chuva e chão molhado nos mapas abertos, halos, armas gastas (`gasta`), marca de tiro por tipo de parede (`bate`) e som de bala passando (`zun`). Textura nova feita por código precisa entrar em `healTex()`.
 - Se as casas ficarem pretas em algum Android, a correção está em `healTex()`.
 
 ## Falta testar
@@ -32,10 +33,10 @@
 12. Comandos rápidos para amigos e bots (vem comigo, defende aqui).
 13. Medir se um lado leva vantagem no Morro e na Escola.
 14. Complexo é o mapa mais simples: merece a repaginada que Galpão e Castelo tiveram.
-15. Tetos marrons manchados em Metrô, Galpão e Escola: trocar por laje, forro ou telha.
-16. Paredes lisas com manchas repetidas em Morro e Escola: textura nova, cartazes, canos.
-17. Chuva ou neblina leve, além de dia e noite.
-18. Céu com nuvens andando e poeira nos raios de sol.
+15. Cartazes e canos nas paredes lisas de Morro e Escola.
+16. Névoa baixa que esconde o inimigo: igual para todos, e os bots também têm de enxergar menos.
+17. Céu com nuvens andando e poeira nos raios de sol.
+18. Mapa de neve original.
 
 ## Só para pensar, não fazer ainda
 - Mapa que vai quebrando com tiros: decidir o que quebra, com quantos tiros, e lembrar que todos na sala precisam ver o mesmo estrago, os bots mudam de caminho e pesa no celular.

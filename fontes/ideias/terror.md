@@ -9,6 +9,7 @@
 - Lugares: corredores amarelados, estacionamento, piscina, hospital, prisão, mercado, cinema, pátio de trens, escritório e outros.
 - Quem fica muito tempo sem achar item recebe ajuda: setas no caminho e telefone tocando (tempos em `AJ`).
 - No celular, dois toques rápidos na bola fazem correr. Ainda em teste; a alternativa é um botão CORRER.
+- Visual: piso molhado que reflete (inclusive o Frank), cantos escuros, relevo, poeira no facho da lanterna. O que está atrás de parede não é pintado (`TAPA`), por isso ficou leve.
 - Mini tutorial de 6 telas em Como jogar.
 
 ## Falta testar
@@ -32,5 +33,4 @@ Os 48 labirintos testados tinham solução. Quem sabe o caminho leva uns 2,6 min
 12. Umas 12 fitas de história, com sorteio.
 13. Noite especial com regra sorteada.
 14. Escritório, Pátio e Piscina vazios perto das paredes: móveis, papéis, marcas.
-15. Variar as manchas de umidade das paredes.
-16. Despertador que atrai o Frank para longe.
+15. Despertador que atrai o Frank para longe.
